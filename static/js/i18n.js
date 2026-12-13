@@ -32,7 +32,7 @@
     "prod.title": "What I'm working on",
     "tag.ai": "AI platform",
     "tag.desktop": "Desktop app",
-    "p1.tag": "Data Assistant · Free trial",
+    "p1.tag": "Data Assistant",
     "p1.t": "Talkins: chat with your Excel data",
     "p1.d": "Upload a file and ask in everyday language. Get figures, charts, summaries, and presentation slides without mastering formulas.",
     "p1.cta": "Try Talkins",
